@@ -1,0 +1,70 @@
+{
+  // Use IntelliSense to learn about possible attributes.
+  // Hover to view descriptions of existing attributes.
+  // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "ScooterCannonball-Mobile",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart"
+    },
+    {
+      "name": "ScooterCannonball-Mobile (profile mode)",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "profile"
+    },
+    {
+      "name": "ScooterCannonball-Mobile (release mode)",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "release"
+    },
+    {
+      "name": "authentication_repository",
+      "cwd": "packages/authentication_repository",
+      "request": "launch",
+      "type": "dart"
+    },
+    {
+      "name": "location_api",
+      "cwd": "packages/location_api",
+      "request": "launch",
+      "type": "dart"
+    },
+    {
+      "name": "location_repository",
+      "cwd": "packages/location_repository",
+      "request": "launch",
+      "type": "dart"
+    },
+    {
+      "name": "sqlite_location_api",
+      "cwd": "packages/sqlite_location_api",
+      "request": "launch",
+      "type": "dart"
+    },
+    {
+      "name": "sqlite_location_api (profile mode)",
+      "cwd": "packages/sqlite_location_api",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "profile"
+    },
+    {
+      "name": "sqlite_location_api (release mode)",
+      "cwd": "packages/sqlite_location_api",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "release"
+    },
+    {
+      "name": "user_repository",
+      "cwd": "packages/user_repository",
+      "request": "launch",
+      "type": "dart"
+    }
+  ]
+}

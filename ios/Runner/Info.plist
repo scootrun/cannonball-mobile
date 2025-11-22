@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>com.transistorsoft.fetch</string>
+	</array>
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>Cannonball</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>scooter_cannonball</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>LSApplicationQueriesSchemes</key>
+	<array>
+		<string>tel</string>
+	</array>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>MBXAccessToken</key>
+	<string>sk.eyJ1Ijoic2Nvb3RlcmNhbm5vbmJhbGxydW4iLCJhIjoiY2w2dGVxemo2MHFxejNicTlsb2p0YXk0NSJ9.LFo1ohmyZvjD9kINFDfbLw</string>
+	<key>MGLMapboxAccessToken</key>
+	<string>pk.eyJ1Ijoic2Nvb3RlcmNhbm5vbmJhbGxydW4iLCJhIjoiY2pmcXlqOWt1MHNzdTJ3cGh6N2libTIyZCJ9.rUl6WN0h1mTrzYm_qHHLew</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_dartobservatory._tcp</string>
+	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>We need camera access to let you take photos of landmarks for scorecard verification.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Your location will be periodically shared with Scooter Cannonball while riding. Background sharing can be toggled in Settings.</string>
+	<key>NSLocationAlwaysUsageDescription</key>
+	<string>Your location is used to track your travel progress during the event. Sharing is disabled by default and can be toggled on or off anytime in Settings.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Your location is used to verify checkpoints for scorecard verification. Location sharing only occurs when you initiate it.</string>
+	<key>NSMotionUsageDescription</key>
+	<string>Motion sensors help the app detect vehicle or scooter travel and extend battery life while using background location sharing.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>We need access to save photos of landmarks for scorecard verification to your library.</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>fetch</string>
+		<string>location</string>
+	</array>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIMainStoryboardFile</key>
+	<string>Main</string>
+	<key>UIRequiresFullScreen</key>
+	<true/>
+	<key>UIStatusBarHidden</key>
+	<true/>
+	<key>UIStatusBarStyle</key>
+	<string>UIStatusBarStyleLightContent</string>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UIViewControllerBasedStatusBarAppearance</key>
+	<false/>
+	<key>UIApplicationSupportsIndirectInputEvents</key>
+	<true/>
+</dict>
+</plist>

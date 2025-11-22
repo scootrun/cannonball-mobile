@@ -1,0 +1,17 @@
+name: photo_repository
+description: A repository which handles photo related requests
+version: 1.0.0+1
+publish_to: none
+
+environment:
+  sdk: ">=2.17.0 <3.0.0"
+
+dependencies:
+  http: ^1.0.0
+  photo_api:
+    path: ../photo_api
+
+dev_dependencies:
+  mocktail: ^0.3.0
+  test: ^1.19.2
+  very_good_analysis: ^3.0.1
